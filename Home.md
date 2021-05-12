@@ -5,6 +5,7 @@ Welcome to the slinky-test wiki!
 * Page Load Time
 * Speedtest measurements including distance to server (fork librespeed/speedtest as a git submodule and build a chrome extension on top of it?)
 * DNS delay 
+* Extend the chrome extension to test video streaming app performance (i.e., video bitrate)
 
 ### Overall goals
 * Compare performance to external factors like location + weather
