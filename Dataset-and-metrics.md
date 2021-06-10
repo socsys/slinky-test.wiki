@@ -22,7 +22,7 @@ During this measurement study, we will not ask the users for personally identifi
 ## Available datasets:
 
 * **Starlink and OneWeb satellites TLE Data:** https://www.celestrak.com/NORAD/elements/
-* **Weather data:** https://openweathermap.org/api. In the following is a sample of data that we can get
+* **Weather data:** https://openweathermap.org/api. In the following is a sample of data that we can get:
 
         `{u'clouds': {u'all': 40},`<br>
          `u'name': u'London', `<br>
