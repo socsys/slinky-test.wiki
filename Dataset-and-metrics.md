@@ -22,3 +22,28 @@ During this measurement study, we will not ask the users for personally identifi
 ## Available datasets:
 
 * **Starlink and OneWeb satellites TLE Data:** https://www.celestrak.com/NORAD/elements/
+* **Weather data:** https://openweathermap.org/api. In the following is a sample of data that we can get
+
+        `{u'clouds': {u'all': 40},`<br>
+         `u'name': u'London', `<br>
+         `u'visibility': 10000, `<br>
+         `u'sys': {u'country': u'GB', u'type': 2, u'id': 2019646, `<br>
+ 	          `u'sunrise': 1623296634, `<br>
+ 	          `u'sunset': 1623356175}, `<br>
+         `u'weather': [{u'main': u'Clouds', `<br>
+ 	               `u'id': 802, `<br>
+ 	               `u'icon': u'03d', `<br>
+                       `u'description': u'scattered clouds'}], `<br>
+         `u'coord': {u'lat': 51.5085, u'lon': -0.1257}, `<br>
+         `u'base': u'stations', `<br>
+         `u'timezone': 3600, `<br>
+         `u'dt': 1623314238, `<br>
+         `u'main': {u'temp': 292.12, `<br>
+ 	           `u'temp_max': 293.85, `<br>
+ 	           `u'humidity': 78, `<br>
+ 	           `u'pressure': 1022, `<br>
+ 	           `u'temp_min': 289.76, `<br>
+ 	           `u'feels_like': 292.11}, `<br>
+         `u'id': 2643743, `<br>
+         `u'wind': {u'gust': 2.68, u'speed': 0.45, u'deg': 291}, `<br>
+         `u'cod': 200}`<br>
