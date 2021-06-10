@@ -25,25 +25,25 @@ During this measurement study, we will not ask the users for personally identifi
 * **Weather data:** https://openweathermap.org/api. In the following is a sample of data that we can get:
 
         `{u'clouds': {u'all': 40},`
-         `u'name': u'London', `<br>
-         `u'visibility': 10000, `<br>
-         `u'sys': {u'country': u'GB', u'type': 2, u'id': 2019646, `<br>
- 	          `u'sunrise': 1623296634, `<br>
- 	          `u'sunset': 1623356175}, `<br>
-         `u'weather': [{u'main': u'Clouds', `<br>
- 	               `u'id': 802, `<br>
- 	               `u'icon': u'03d', `<br>
-                       `u'description': u'scattered clouds'}], `<br>
-         `u'coord': {u'lat': 51.5085, u'lon': -0.1257}, `<br>
-         `u'base': u'stations', `<br>
-         `u'timezone': 3600, `<br>
-         `u'dt': 1623314238, `<br>
-         `u'main': {u'temp': 292.12, `<br>
- 	           `u'temp_max': 293.85, `<br>
- 	           `u'humidity': 78, `<br>
- 	           `u'pressure': 1022, `<br>
- 	           `u'temp_min': 289.76, `<br>
- 	           `u'feels_like': 292.11}, `<br>
-         `u'id': 2643743, `<br>
-         `u'wind': {u'gust': 2.68, u'speed': 0.45, u'deg': 291}, `<br>
-         `u'cod': 200}`<br>
+         `u'name': u'London', `
+         `u'visibility': 10000, `
+         `u'sys': {u'country': u'GB', u'type': 2, u'id': 2019646, `
+ 	          `u'sunrise': 1623296634, `
+ 	          `u'sunset': 1623356175}, `
+         `u'weather': [{u'main': u'Clouds', `
+ 	               `u'id': 802, `
+ 	               `u'icon': u'03d', `
+                       `u'description': u'scattered clouds'}], `
+         `u'coord': {u'lat': 51.5085, u'lon': -0.1257}, `
+         `u'base': u'stations', `
+         `u'timezone': 3600, `
+         `u'dt': 1623314238, `
+         `u'main': {u'temp': 292.12, `
+ 	           `u'temp_max': 293.85, `
+ 	           `u'humidity': 78, `
+ 	           `u'pressure': 1022, `
+ 	           `u'temp_min': 289.76, `
+ 	           `u'feels_like': 292.11}, `
+         `u'id': 2643743, `
+         `u'wind': {u'gust': 2.68, u'speed': 0.45, u'deg': 291}, `
+         `u'cod': 200}`
