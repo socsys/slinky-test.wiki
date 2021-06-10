@@ -17,4 +17,4 @@ During this measurement study, we will not ask the users for personally identifi
 * **Upload speed - Mbps:** It is the average upload rate. With the same principles, the client browser tries to upload several chunks of data to the speed test server. Then the average upload rate is calculated as the ratio between the uploaded (and ACKed) data size to the time taken to upload it.
 * **Latency - ms:** The average ping RTT latency between the client browser and the server. LibreSpeed sends 3 ping packets and calculates their average RTT.
 * **Jitter - ms:** The variation of the ping latency and it is calculated as weighted average.
-Estimated received signal strength - dBm: It is an estimated calculation for the signal strength received at the ground station. The calculation is based on the serving satellite parameters (e.g., TX power, elevation angle, altitude) and the weather conditions. 
+* **Estimated received signal strength - dBm:** It is an estimated calculation for the signal strength received at the ground station. The calculation is based on the serving satellite parameters (e.g., TX power, elevation angle, altitude) and the weather conditions. 
