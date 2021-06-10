@@ -18,3 +18,7 @@ During this measurement study, we will not ask the users for personally identifi
 * **Latency - ms:** The average ping RTT latency between the client browser and the server. LibreSpeed sends 3 ping packets and calculates their average RTT.
 * **Jitter - ms:** The variation of the ping latency and it is calculated as weighted average.
 * **Estimated received signal strength - dBm:** It is an estimated calculation for the signal strength received at the ground station. The calculation is based on the serving satellite parameters (e.g., TX power, elevation angle, altitude) and the weather conditions. 
+
+## Available datasets:
+
+* **Starlink satellites TLE Data:** https://www.celestrak.com/NORAD/elements/
