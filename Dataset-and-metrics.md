@@ -24,7 +24,7 @@ During this measurement study, we will not ask the users for personally identifi
 * **Starlink and OneWeb satellites TLE Data:** https://www.celestrak.com/NORAD/elements/
 * **Weather data:** https://openweathermap.org/api. In the following is a sample of data that we can get:
 
-        `{u'clouds': {u'all': 40},`<br>
+        `{u'clouds': {u'all': 40},`
          `u'name': u'London', `<br>
          `u'visibility': 10000, `<br>
          `u'sys': {u'country': u'GB', u'type': 2, u'id': 2019646, `<br>
